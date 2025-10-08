@@ -1,7 +1,7 @@
 const apiKey = "6675d9f75dd64796848134750250810";
 const cidade = "Santana de Parnaiba";
 
-    fetch(`http://api.weatherapi.com/v1/current.json?key=${apiKey}&q=${cidade}&lang=pt&aqi=no`)
+    fetch(`https://api.weatherapi.com/v1/current.json?key=${apiKey}&q=${cidade}&lang=pt&aqi=no`)
         .then(res => res.json())
         .then(data => {
             console.log("Resposta da API:", data);
@@ -21,4 +21,5 @@ const cidade = "Santana de Parnaiba";
         .catch(err => {
           document.getElementById("temperatura").innerText = "Erro ao carregar o clima.";
           console.error("Erro ao buscar clima:", err);
+
         });
