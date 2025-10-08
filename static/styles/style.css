@@ -1,0 +1,156 @@
+@import url('https://fonts.googleapis.com/css2?family=Jersey+10&family=Press+Start+2P&display=swap');
+
+:root{
+    --fonte-principal: 'Press Start 2P', cursive;
+}
+
+.logo{
+    width: 80px;
+    position: absolute;
+    left: 10px;
+    top: 10px;
+}   
+
+body{
+    margin: 0;
+    padding: 0;
+}
+
+.fundo{
+    position: fixed;
+    top: 0;
+    left: 0;
+    min-width: 100%;
+    height: 100%;
+    z-index: -1;
+    object-fit: cover
+}
+
+#clima-info{
+    position: absolute;
+    top: 30%;
+    left: 38%;
+    text-align: center;
+    color: black;
+    font-family: Arial, sans-serif;
+
+    width: 400px;
+    height: 260px;
+    border: 1px solid black;
+    background-color: #bfbfc4; 
+    display: flex;
+    flex-direction: column;
+}
+
+.janela-topo {
+    height: 35px;
+    width: 100%;
+    background: linear-gradient(to right, #c0c0c0 35px, #0000aa 35px); /* botão + azul */
+    border-bottom: 1px solid black;
+    position: relative;
+}
+
+.janela-x {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 35px;
+    height: 35px;
+    background-color: #c0c0c0;
+    border-right: 1px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.janela-x:hover {
+    background-color: #a0a0a0;
+}
+
+#temperatura{
+    text-align: center;
+    color: black;
+    font-family: Arial, sans-serif;
+}
+
+.cidade{
+    font-size: 20px;
+    font-weight: bold;
+    font-family: var(--fonte-principal);
+    position: absolute;
+    left: 9px;
+    top: 50px;
+}
+
+.temp{
+    font-size: 30px;
+    font-weight: bold;
+    font-family: var(--fonte-principal);
+    position: absolute;
+    left: 115px;
+    top: 110px;
+}
+
+.clima{
+    font-size: 20px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    position: absolute;
+    left: 100px;
+    top: 155px;
+}
+
+.icon{
+    position: absolute;
+    left: 150px;
+    top: 180px;
+    width: 90px;
+    height: 90px;
+}
+
+@media (max-width: 600px) {
+
+    .fundo {
+        background-image: url('minha-imagem.png');
+        background-size: cover;     /* ou "contain" dependendo do caso */
+        background-position: center;
+        background-repeat: no-repeat;
+        width: 100%;
+        background-size: contain;
+    }
+
+    #clima-info {
+        width: 350px;
+        left: 5%;
+        top: 30%;
+    }
+
+    .cidade {
+        font-size: 16px;
+        left: 20px;
+        top: 60px;
+    }
+
+    .temp {
+        font-size: 24px;
+        left: 110px;
+        top: 120px;
+    }
+
+    .clima {
+        font-size: 16px;
+        left: 98px;
+        top: 160px;
+    }
+
+    .icon {
+        left: 140px;
+        top: 190px;
+        width: 80px;
+        height: 80px;
+    }
+
+}
