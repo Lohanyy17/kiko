@@ -114,8 +114,7 @@ body{
 @media (max-width: 600px) {
 
     .fundo {
-        background-image: url('minha-imagem.png');
-        background-size: cover;     /* ou "contain" dependendo do caso */
+        background-size: cover;    
         background-position: center;
         background-repeat: no-repeat;
         width: 100%;
@@ -152,5 +151,6 @@ body{
         width: 80px;
         height: 80px;
     }
+
 
 }
